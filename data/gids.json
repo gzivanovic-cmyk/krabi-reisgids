@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:02:23+00:00",
+  "updated": "2026-11-29T11:02:31+00:00",
   "gids": {
     "title": "Zes maanden proefwonen in Krabi",
     "checked": "2026-10-18",
@@ -2306,6 +2306,17 @@
       "type": "reel",
       "date": "2026-11-21",
       "account": "@globaldates.travel",
+      "media": "video",
+      "added": "2026-11-29"
+    },
+    {
+      "section": "activiteiten",
+      "text": "Top 7 stranden van Koh Samui: Chaweng, Crystal Bay, Choeng Mon, Coral Cove, Taling Ngam, W Beach, Five Island Beach.",
+      "quote": "Koh Samui is ook mooi hoor! Vlak bij Koh pangnan",
+      "url": "https://www.instagram.com/p/DgM7dBiJadJ/",
+      "type": "reel",
+      "date": "2026-11-27",
+      "account": "@tng.insamui",
       "media": "video",
       "added": "2026-11-29"
     }
