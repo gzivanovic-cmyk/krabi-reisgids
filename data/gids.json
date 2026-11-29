@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:02:00+00:00",
+  "updated": "2026-11-29T11:02:08+00:00",
   "gids": {
     "title": "Zes maanden proefwonen in Krabi",
     "checked": "2026-10-18",
@@ -2275,6 +2275,17 @@
       "date": "2026-11-15",
       "account": "@globaldates.travel",
       "media": "video",
+      "added": "2026-11-29"
+    },
+    {
+      "section": "activiteiten",
+      "text": "Krabi voorbij de stranden: Krabi Town, nachtmarkten en rustig leven als een local (Khlong Muang Beach i.p.v. Ao Nang).",
+      "quote": "Nog een behulpzame Krabi guide",
+      "url": "https://www.instagram.com/p/DfPW0oik2rG/",
+      "type": "post",
+      "date": "2026-11-16",
+      "account": "@chasingthailand",
+      "media": "foto",
       "added": "2026-11-29"
     }
   ]
