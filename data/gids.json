@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-15T11:05:46+00:00",
+  "updated": "2026-11-29T11:02:00+00:00",
   "gids": {
     "title": "Zes maanden proefwonen in Krabi",
     "checked": "2026-10-18",
@@ -2265,6 +2265,17 @@
       "account": "@itsalizidan",
       "media": "video",
       "added": "2026-11-15"
+    },
+    {
+      "section": "activiteiten",
+      "text": "Krabi-reisgids (gratis via reactie MANGO): doen, stranden, eilandhoppen, eten, slapen.",
+      "quote": "Mango!!",
+      "url": "https://www.instagram.com/p/DZGJ_-SMRpH/",
+      "type": "reel",
+      "date": "2026-11-15",
+      "account": "@globaldates.travel",
+      "media": "video",
+      "added": "2026-11-29"
     }
   ]
 }
