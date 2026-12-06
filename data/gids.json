@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T11:02:31+00:00",
+  "updated": "2026-12-06T10:57:34+00:00",
   "gids": {
     "title": "Zes maanden proefwonen in Krabi",
     "checked": "2026-10-18",
@@ -2319,6 +2319,24 @@
       "account": "@tng.insamui",
       "media": "video",
       "added": "2026-11-29"
+    },
+    {
+      "section": "activiteiten",
+      "text": "Krabi-bezoek: rots in zee en strand (Instagram-tip van Kim).",
+      "url": "https://www.instagram.com/p/DgGAwUeum5f/",
+      "type": "post",
+      "date": "2026-11-29",
+      "account": "@moments_of_yugen",
+      "added": "2026-12-06"
+    },
+    {
+      "section": "activiteiten",
+      "text": "Krabi: beste restaurants, bars en nachtmarkten (Instagram-tip van Kim).",
+      "url": "https://www.instagram.com/p/Dfv6pFUASZA/",
+      "type": "post",
+      "date": "2026-12-03",
+      "account": "@wherenextfamily",
+      "added": "2026-12-06"
     }
   ]
 }
