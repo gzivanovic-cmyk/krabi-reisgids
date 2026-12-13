@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T10:57:34+00:00",
+  "updated": "2026-12-13T10:51:01+00:00",
   "gids": {
     "title": "Zes maanden proefwonen in Krabi",
     "checked": "2026-10-18",
@@ -2337,6 +2337,27 @@
       "date": "2026-12-03",
       "account": "@wherenextfamily",
       "added": "2026-12-06"
+    },
+    {
+      "section": "activiteiten",
+      "text": "Populaire plekken in Thailand: o.a. Phi Phi-eilanden (Maya Bay, Monkey Beach, Bamboo Island) en Pattaya.",
+      "url": "https://www.instagram.com/p/Df-bqHOjCO6/",
+      "type": "post",
+      "date": "2026-12-12",
+      "account": "@thailand.explores",
+      "media": "foto",
+      "added": "2026-12-13"
+    },
+    {
+      "section": "activiteiten",
+      "text": "Waar verblijf je op Koh Phangan: kies je verblijf op gebied (Full Moon, rustige stranden), niet alleen op strandfoto's.",
+      "quote": "Deze is behulpzaam!! Gaat allemaal over Koh pangnan!",
+      "url": "https://www.instagram.com/p/DYCtNpaE0I-/",
+      "type": "post",
+      "date": "2026-12-12",
+      "account": "@chang_phanganguide",
+      "media": "foto",
+      "added": "2026-12-13"
     }
   ]
 }
